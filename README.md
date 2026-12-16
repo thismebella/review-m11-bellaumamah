@@ -31,7 +31,8 @@ Kinerja beberapa algoritma Machine Learning, yaitu Random Forest, Nearest Neighb
 1. **Data:** Dataset yang digunakan terdiri dari nilai akademik 1.854 mahasiswa yang mengikuti mata kuliah Bahasa Turki I di salah satu universitas negeri di Turki pada semester ganjil tahun akademik 2019–2020.
 2. **Pra-pemrosesan:** Data akademik dari 1.854 mahasiswa disiapkan dengan menggunakan tiga parameter, yaitu nilai ujian tengah semester (UTS), jurusan, dan fakultas. Data tersebut digunakan sebagai variabel masukan untuk proses prediksi nilai ujian akhir.
 3. **Pemodelan:** Menggunakan enam algoritma Machine Learning (Random Forest, Nearest Neighbour, SVM, Logistic Regression, Naïve Bayes, dan KNN) untuk memprediksi nilai ujian akhir mahasiswa.
-4. **Evaluasi:** Hasil penelitian menunjukkan bahwa model yang diusulkan memperoleh tingkat akurasi klasifikasi sebesar **70–75%**.
+4. **Evaluasi:** Metode	Akurasi Random Forest	74,6%; Neural Network	74,6%; SVM	73,5%; Logistic Regression	71,7%; Naïve Bayes	71,3%
+KNN	69,9%; Kesimpulan: Metode dengan akurasi tertinggi adalah Random Forest dan Neural Network, masing-masing sebesar 74,6%.
 
 ## 5. Kelebihan
 
@@ -54,12 +55,13 @@ Machine Learning dapat membantu memprediksi prestasi mahasiswa berdasarkan data 
 
 ## 8. Uji Coba di Google Colab
 
-**Notebook yang dicoba:** (contoh) notebook klasifikasi PlantVillage dengan CNN di Google Colab.
+**Notebook yang dicoba:** Hasil Perhitungan Random Forest akurasi tertinggi di Google Colab.
 
-*(Di sini mahasiswa menempelkan screenshot hasil, misalnya grafik akurasi atau contoh prediksi.)*
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/04784c64-1291-435f-9b87-19d8ec4bd319" />
 
 Contoh jika error:
-> Muncul `ModuleNotFoundError: No module named 'tensorflow_datasets'`. Saya menambahkan sel `!pip install tensorflow-datasets`, lalu menjalankan ulang notebook dari atas. Setelah itu notebook berjalan.
+> Muncul Starting RandomizedSearchCV... this will be much faster.
+Fitting 3 folds for each of 20 candidates, totalling 60 fits pada sel Non-Linear SVR sehingga saya screenshoot hasil akurasi random forest dari github 
 
 ## 9. Sumber
 
